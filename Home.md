@@ -1,6 +1,6 @@
 Welcome to the learngit wiki!
 
-tail command reference:
+Refer to following 'tail' command reference for the exercise. Try to keep the format same for headers and code snippets.
 
 # tail
 
