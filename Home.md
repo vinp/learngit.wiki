@@ -1,6 +1,6 @@
 Welcome to the learngit wiki!
 
-Refer to following 'tail' command reference for the exercise. Try to keep the format same for headers and code snippets.
+Refer to following 'tail' [command reference](https://ss64.com/bash/tail.html) for the exercise. Try to keep the format same for headers and code snippets.
 
 # tail
 
